@@ -1,7 +1,3 @@
-Bienvenue sur le tutoriel de GDevelop
-
-[[/images/gdevelop-home.png|width=300px]]
-
 # Installation de l'outil
 
 Il est possible d'obtenir une copie de GDevelop à l'adresse suivante : https://gdevelop-app.com/
