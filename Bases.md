@@ -45,8 +45,8 @@ Section #4 : un onglet pour les évènements (comme des actions)
 
 Pour exécuter la scène, on clique sur le boutton START 
 
-[[/images/gdevelop-project-manager-button-start.png|width=200px|frame]]
+[[/images/gdevelop-project-manager-button-start.png|width=500px|frame]]
 
 On obtiendra le jeu dans un nouvel onglet.
 
-[[/images/gdevelop-project-manager-button-start-result.png|width=200px|frame]]
+[[/images/gdevelop-project-manager-button-start-result.png|width=500px|frame]]

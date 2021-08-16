@@ -16,58 +16,58 @@ Les variables globales peuvent être au niveau du jeu ou au niveau de la scène.
 
 Déclarons une variable globale pour la scène (myscore). On va l'initialiser à 0 au début de la scène (on utilisera la condition : At the beginning of the scene).
 
-[[/images/gdevelop-pgm-variable-begin-scene.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-begin-scene.png|width=500px|frame]]
 
 On va choisir Value of a scene variable (utiliser le bon nom de variable et initialiser à 0). La variable myscore sera donc à 0 au début du jeu.
 
-[[/images/gdevelop-pgm-variable-scene-init.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-init.png|width=500px|frame]]
 
 Ensuite on fera en sorte de changer cette variable uniquement quand on va cliquer sur le personnage. On va utiliser le code de l'interaction permettant de faire disparaître le personnage quand on clique dessus. On va simplement ajouter une action qui va augmenter de 1 la variable myscore.
 
 On utilise la même instruction qu'avant, simplement on sélectionne + (add)
 
-[[/images/gdevelop-pgm-variable-scene-add.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-add.png|width=500px|frame]]
 
 On a un principe de compteur. Dès que l'on clique sur le personnage, on augmente de 1 une variable.
 
 Tout est interne à l'ordinateur. En utilisant le debugger, on voit effectivement que la variable a augmenté.
 
-[[/images/gdevelop-pgm-variable-scene-debugger.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-debugger.png|width=500px|frame]]
 
 Si on souhaite visualiser le résultat dans la scène, on doit mettre en place un élément graphique (de type UI - User Interface).
 
 Pour ce faire, on va ajouter une couche UI dans la scène.
 
-[[/images/gdevelop-pgm-variable-scene-add-layer.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-add-layer.png|width=500px|frame]]
 
 On va simplement renommer la couche en UI.
 
-[[/images/gdevelop-pgm-variable-scene-add-layer-with-name-ui.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-add-layer-with-name-ui.png|width=500px|frame]]
 
 On va déclarer un nouvel objet de type TEXT permettant d'afficher le contenu de la variable myscore.
 
-[[/images/gdevelop-pgm-variable-scene-add-text-element.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-add-text-element.png|width=500px|frame]]
 
 On va créer l'élément graphique Score (de type TEXT).
 
-[[/images/gdevelop-pgm-variable-scene-set-text-element.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-set-text-element.png|width=500px|frame]]
 
 On va créer l'élément graphique Score (de type TEXT).
 
-[[/images/gdevelop-pgm-variable-scene-set-text-element.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-set-text-element.png|width=500px|frame]]
 
 Ensuite on peut simplement glisser et déposer l'objet dans la scène. Il faudra s'assurer qu'il est bien dans la couche UI.
 
-[[/images/gdevelop-pgm-variable-scene-set-text-element-in-UI-layer.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-set-text-element-in-UI-layer.png|width=500px|frame]]
 
 Il faudra simplement ajouter des instructions dans le programme pour dire d'affiche le contenu de la variable dans cet élément.
 Attention l'élément affiche un texte donc on doit convertir la valeur numérique. Ceci donne l'instruction suivante : ToString(Variable(myscore))
 
-[[/images/gdevelop-pgm-variable-scene-change-text-element.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-change-text-element.png|width=500px|frame]]
 
 On pourra appeler ce code à chaque fois que l'on modifie la variable.
 
-[[/images/gdevelop-pgm-variable-scene-finale-step.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-scene-finale-step.png|width=500px|frame]]
 
 Testez et vérifiez que tout fonctionne.
 
@@ -76,15 +76,15 @@ Testez et vérifiez que tout fonctionne.
 Ici, on souhaite attacher une variable à un objet. Déclarons une variable HIT qui comptera le nombre de fois que l'on touche un objet.
 Le principe est similaire à la section précédent sauf que la variable est déclarée pour l'objet uniquement.
 
-[[/images/gdevelop-pgm-variable-object-add.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-object-add.png|width=500px|frame]]
 
 On va simplement changer l'action. Quand je clique sur le personnage, je vais ajouter 1 à la variable HIT.
 
-[[/images/gdevelop-pgm-variable-object-modify.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-object-modify.png|width=500px|frame]]
 
 On veut maintenant afficher le contenu de la variable HIT de l'objet. On va donc rechercher l'objet et sa variable (cela se traduit par ToString(ElfFemale.Variable(hit))).
 
-[[/images/gdevelop-pgm-variable-object-display.png|width=200px|frame]]
+[[/images/gdevelop-pgm-variable-object-display.png|width=500px|frame]]
 
 On retrouve le même résultat qu'avant sauf que maintenant on a une variable associée avec un objet.
 
@@ -106,11 +106,11 @@ Actuellement on fait disparaître le personnage dès le premier coup. On va simp
 
 On va cliquer sur ajouter Add condition dans la section des événements. On choisit l'objet Elffemale, on veut vérifier si HIT = 5.
 
-[[/images/gdevelop-pgm-condition-simple.png|width=200px|frame]]
+[[/images/gdevelop-pgm-condition-simple.png|width=500px|frame]]
 
 Dans le cas où HIT = 5, on va détruire l'objet.
 
-[[/images/gdevelop-pgm-condition-simple-action.png|width=200px|frame]]
+[[/images/gdevelop-pgm-condition-simple-action.png|width=500px|frame]]
 
 Testez et vérifiez que tout fonctionne.
 
@@ -130,15 +130,15 @@ Pour effectuer une opération plusieurs fois, on va définir un événement REPE
 
 On va donc créer un événement (de type REPEAT).
 
-[[/images/gdevelop-pgm-loop-simple.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-simple.png|width=500px|frame]]
 
 On définira 5 répétitions ou itérations. De plus, on souhaite déclencher la boucle quand on a cliqué sur le personnage. Il faut donc imbriquer les événements, car ils sont liés (voyez la flèche).
 
-[[/images/gdevelop-pgm-loop-simple-subevent.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-simple-subevent.png|width=500px|frame]]
 
 On va ensuite définir ce qui va être répété. On souhaite changer le contenu de la variable et l'afficher.
 
-[[/images/gdevelop-pgm-loop-simple-subevent-action.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-simple-subevent-action.png|width=500px|frame]]
 
 Le résultat fera en sorte que lors d'un clic sur le personnage, l'afficheur va afficher 4 (il compte trop vite pour qu'on voit défiler les chiffres).
 
@@ -150,15 +150,15 @@ On peut aussi effectuer des boucles sur des éléments présents dans la scène.
 
 Je dois mettre en place une boucle (un événement) sur des objets et pour chaque itération j'augmente de 1 le contenu d'une variable globale (voir comment déclarer une variable).
 
-[[/images/gdevelop-pgm-loop-object.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-object.png|width=500px|frame]]
 
 Je dois ensuite choisir sur quel objet je veux effectuer ma boucle. Et surtout ajoutez la condition Trigger once, pour éviter que la boucle soit sans fin.
 
-[[/images/gdevelop-pgm-loop-object-example-count.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-object-example-count.png|width=500px|frame]]
 
 Le programme va compter les éléments présents dans a scène.
 
-[[/images/gdevelop-pgm-loop-object-example-count-resu.png|width=200px|frame]]
+[[/images/gdevelop-pgm-loop-object-example-count-resu.png|width=500px|frame]]
 
 Testez et vérifiez que tout fonctionne.
 
@@ -176,31 +176,31 @@ Pour déclarer une simple fonction dans GDevelop, il faut créer une extension. 
 
 On doit déclarer une nouvelle fonction.
 
-[[/images/gdevelop-pgm-function-add.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add.png|width=500px|frame]]
 
 On doit ajouter une nouvelle fonction.
 
-[[/images/gdevelop-pgm-function-add-new-function.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function.png|width=500px|frame]]
 
 On va choisir une nouvelle action.
 
-[[/images/gdevelop-pgm-function-add-new-function-action.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function-action.png|width=500px|frame]]
 
 On doit ajouter un paramètre (disons un élément TEXT). Il s'agit de définir ce que la fonction prendra en entrée (on a changé le nom de la fonction pour displaycoucou). Il s'agit d'un objet de type TEXT avec le nom textobject.
 
-[[/images/gdevelop-pgm-function-add-new-function-parameters.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function-parameters.png|width=500px|frame]]
 
 On va simplement dire d'afficher COUCOU sur l'objet en entrée de la fonction.
 
-[[/images/gdevelop-pgm-function-add-new-function-actions.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function-actions.png|width=500px|frame]]
 
 Assurez-vous d'avoir les 2 éléments suivants.
 
-[[/images/gdevelop-pgm-function-add-new-function-config.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function-config.png|width=500px|frame]]
 
 Normalement quand vous allez voir dans la liste des fonctions associées avec un objet de type TEXT, vous allez voir votre fonction.
 
-[[/images/gdevelop-pgm-function-add-new-function-resu.png|width=200px|frame]]
+[[/images/gdevelop-pgm-function-add-new-function-resu.png|width=500px|frame]]
 
 Vous pourrez maintenant appeler directement votre fonction depuis le code du programme.
 
