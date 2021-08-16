@@ -5,3 +5,4 @@ Bienvenue sur le tutoriel de GDevelop
 * [Débuter avec les bases de GDevelop](wiki/Bases)
 * [Créer un jeu vide](wiki/Nouveau-jeu)
 * [Créer une simple interaction](wiki/EmptyGame)
+* [Les bases de la programmation](wiki/Programmation-de-base)
