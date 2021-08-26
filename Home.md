@@ -5,7 +5,7 @@
 * [Installer GDevelop](wiki/Bases)
 * [Créer un jeu vide](wiki/Nouveau-jeu)
 * [Créer une simple interaction](wiki/EmptyGame)
-* [Les bases de la programmation](wiki/Programmation-de-base)
+* [Les bases de la programmation dans GDevelop](wiki/Programmation-de-base)
 
 
 
